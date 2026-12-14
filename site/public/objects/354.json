@@ -1,0 +1,17 @@
+{
+  "number": 354,
+  "name": "354 Eleonora",
+  "orbit_class": "Main-belt Asteroid",
+  "diameter_km": 148.97,
+  "albedo": 0.201,
+  "sun_distance_au": 2.8,
+  "perihelion_au": 2.49,
+  "aphelion_au": 3.11,
+  "period_years": 4.68,
+  "discovered": "1893-Jan-17",
+  "discovered_by": "Charlois, A.",
+  "discovered_at": "Nice",
+  "sbdb_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=354",
+  "mpc_url": "https://minorplanetcenter.net/db_search/show_object?object_id=354",
+  "source": "JPL Small-Body Database API"
+}

@@ -1,0 +1,707 @@
+{
+  "id": "auto-354",
+  "center": {
+    "ra": 320.0646,
+    "dec": -21.0038
+  },
+  "size_deg": 0.5,
+  "image_px": 585,
+  "arcsec_per_px": 3.077,
+  "orientation": "north up, east left",
+  "coords": "x,y in PNG pixels from top-left; u,v as fractions",
+  "dt_hours": 11.469,
+  "collection": "spherex_qr3",
+  "frames": [
+    {
+      "png": "frame_a.png",
+      "obs_id": "2026W44_1A_0613_1",
+      "detector": "SPHEREx-D2",
+      "mjd": 61341.732909,
+      "utc": "2026-10-28T17:35:23Z",
+      "wavelength_um": 1.2255,
+      "source_url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W44_1A/l2b-v27-2026-303/2/level2_2026W44_1A_0613_1D2_spx_l2b-v27-2026-303.fits"
+    },
+    {
+      "png": "frame_b.png",
+      "obs_id": "2026W44_1A_0726_1",
+      "detector": "SPHEREx-D2",
+      "mjd": 61342.210804,
+      "utc": "2026-10-29T05:03:33Z",
+      "wavelength_um": 1.285,
+      "source_url": "https://irsa.ipac.caltech.edu/ibe/data/spherex/qr3/level2/2026W44_1A/l2b-v27-2026-303/2/level2_2026W44_1A_0726_1D2_spx_l2b-v27-2026-303.fits"
+    }
+  ],
+  "flux_scale_b": 1.0084,
+  "diff_png": "diff.png",
+  "objects": [
+    {
+      "name": "Eleonora",
+      "number": 354,
+      "type": "MB>Middle",
+      "vmag": 11.76,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 324.04,
+          "y": 293.38,
+          "u": 0.5539,
+          "v": 0.5015,
+          "ra": 320.035728,
+          "dec": -21.00455,
+          "in_view": true,
+          "signal_sigma": 1780.7,
+          "vanished": 1.0
+        },
+        {
+          "x": 261.22,
+          "y": 291.58,
+          "u": 0.4465,
+          "v": 0.4984,
+          "ra": 320.093234,
+          "dec": -21.003011,
+          "in_view": true,
+          "signal_sigma": 2798.9,
+          "vanished": 1.0
+        }
+      ],
+      "motion_arcsec": 193.3,
+      "motion_px": 62.8,
+      "rate_arcsec_per_hour": 16.86,
+      "visible_guess": true
+    },
+    {
+      "name": "1989 WT",
+      "number": 8840,
+      "type": "MB>Inner",
+      "vmag": 18.27,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 170.97,
+          "y": 438.11,
+          "u": 0.2923,
+          "v": 0.7489,
+          "ra": 320.175959,
+          "dec": -21.128217,
+          "in_view": true,
+          "signal_sigma": 4.0,
+          "vanished": 1.18
+        },
+        {
+          "x": 66.48,
+          "y": 383.47,
+          "u": 0.1136,
+          "v": 0.6555,
+          "ra": 320.27164,
+          "dec": -21.08143,
+          "in_view": true,
+          "signal_sigma": 4.4,
+          "vanished": 0.94
+        }
+      ],
+      "motion_arcsec": 362.8,
+      "motion_px": 117.9,
+      "rate_arcsec_per_hour": 31.63,
+      "visible_guess": false
+    },
+    {
+      "name": "1998 BG25",
+      "number": 58693,
+      "type": "MB>Middle",
+      "vmag": 19.57,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 451.68,
+          "y": 596.73,
+          "u": 0.7721,
+          "v": 1.02,
+          "ra": 319.918615,
+          "dec": -21.263759,
+          "in_view": false,
+          "signal_sigma": null,
+          "vanished": null
+        },
+        {
+          "x": 354.83,
+          "y": 563.95,
+          "u": 0.6066,
+          "v": 0.964,
+          "ra": 320.007442,
+          "dec": -21.235802,
+          "in_view": true,
+          "signal_sigma": 4.7,
+          "vanished": 1.96
+        }
+      ],
+      "motion_arcsec": 314.6,
+      "motion_px": 102.2,
+      "rate_arcsec_per_hour": 27.43,
+      "visible_guess": false
+    },
+    {
+      "name": "2001 EY17",
+      "number": 107643,
+      "type": "MB>Middle",
+      "vmag": 19.8,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 469.38,
+          "y": 441.76,
+          "u": 0.8024,
+          "v": 0.7551,
+          "ra": 319.902519,
+          "dec": -21.131291,
+          "in_view": true,
+          "signal_sigma": 2.7,
+          "vanished": 0.08
+        },
+        {
+          "x": 311.24,
+          "y": 427.47,
+          "u": 0.532,
+          "v": 0.7307,
+          "ra": 320.047427,
+          "dec": -21.119155,
+          "in_view": true,
+          "signal_sigma": 1.4,
+          "vanished": 0.89
+        }
+      ],
+      "motion_arcsec": 488.6,
+      "motion_px": 158.8,
+      "rate_arcsec_per_hour": 42.6,
+      "visible_guess": false
+    },
+    {
+      "name": "2001 WF10",
+      "number": 89407,
+      "type": "MB>Inner",
+      "vmag": 20.21,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 452.86,
+          "y": 205.62,
+          "u": 0.7741,
+          "v": 0.3515,
+          "ra": 319.917862,
+          "dec": -20.92948,
+          "in_view": true,
+          "signal_sigma": 2.1,
+          "vanished": -0.91
+        },
+        {
+          "x": 322.89,
+          "y": 167.28,
+          "u": 0.552,
+          "v": 0.2859,
+          "ra": 320.036794,
+          "dec": -20.89677,
+          "in_view": true,
+          "signal_sigma": 1.9,
+          "vanished": 0.97
+        }
+      ],
+      "motion_arcsec": 416.9,
+      "motion_px": 135.5,
+      "rate_arcsec_per_hour": 36.35,
+      "visible_guess": false
+    },
+    {
+      "name": "2001 SF39",
+      "number": 360311,
+      "type": "MB>Inner",
+      "vmag": 20.6,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 314.46,
+          "y": 229.78,
+          "u": 0.5375,
+          "v": 0.3928,
+          "ra": 320.044502,
+          "dec": -20.950193,
+          "in_view": true,
+          "signal_sigma": 13.4,
+          "vanished": -0.01
+        },
+        {
+          "x": 116.72,
+          "y": 122.94,
+          "u": 0.1995,
+          "v": 0.2101,
+          "ra": 320.225371,
+          "dec": -20.8588,
+          "in_view": true,
+          "signal_sigma": 1.8,
+          "vanished": 0.05
+        }
+      ],
+      "motion_arcsec": 691.6,
+      "motion_px": 224.8,
+      "rate_arcsec_per_hour": 60.29,
+      "visible_guess": false
+    },
+    {
+      "name": "2009 QQ16",
+      "number": 321418,
+      "type": "MB>Middle",
+      "vmag": 20.6,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 674.74,
+          "y": 333.5,
+          "u": 1.1534,
+          "v": 0.5701,
+          "ra": 319.714571,
+          "dec": -21.038482,
+          "in_view": false,
+          "signal_sigma": null,
+          "vanished": null
+        },
+        {
+          "x": 572.29,
+          "y": 237.05,
+          "u": 0.9783,
+          "v": 0.4052,
+          "ra": 319.808526,
+          "dec": -20.956217,
+          "in_view": true,
+          "signal_sigma": 1.8,
+          "vanished": 0.09
+        }
+      ],
+      "motion_arcsec": 432.9,
+      "motion_px": 140.7,
+      "rate_arcsec_per_hour": 37.75,
+      "visible_guess": false
+    },
+    {
+      "name": "2002 TH112",
+      "number": 220137,
+      "type": "MB>Inner",
+      "vmag": 20.66,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 266.81,
+          "y": 530.68,
+          "u": 0.4561,
+          "v": 0.9071,
+          "ra": 320.08815,
+          "dec": -21.20737,
+          "in_view": true,
+          "signal_sigma": 2.5,
+          "vanished": 1.5
+        },
+        {
+          "x": 107.19,
+          "y": 449.16,
+          "u": 0.1832,
+          "v": 0.7678,
+          "ra": 320.234412,
+          "dec": -21.137613,
+          "in_view": true,
+          "signal_sigma": 2.1,
+          "vanished": 2.06
+        }
+      ],
+      "motion_arcsec": 551.5,
+      "motion_px": 179.2,
+      "rate_arcsec_per_hour": 48.08,
+      "visible_guess": false
+    },
+    {
+      "name": "2000 GY143",
+      "number": 51064,
+      "type": "MB>Middle",
+      "vmag": 20.67,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 119.54,
+          "y": 249.4,
+          "u": 0.2043,
+          "v": 0.4263,
+          "ra": 320.222915,
+          "dec": -20.966892,
+          "in_view": true,
+          "signal_sigma": 3.9,
+          "vanished": 0.19
+        },
+        {
+          "x": 66.15,
+          "y": 210.66,
+          "u": 0.1131,
+          "v": 0.3601,
+          "ra": 320.27173,
+          "dec": -20.933729,
+          "in_view": true,
+          "signal_sigma": 2.8,
+          "vanished": 1.64
+        }
+      ],
+      "motion_arcsec": 202.9,
+      "motion_px": 66.0,
+      "rate_arcsec_per_hour": 17.69,
+      "visible_guess": false
+    },
+    {
+      "name": "2001 BD66",
+      "number": 203185,
+      "type": "MB>Middle",
+      "vmag": 20.8,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 372.93,
+          "y": 152.44,
+          "u": 0.6375,
+          "v": 0.2606,
+          "ra": 319.991019,
+          "dec": -20.884071,
+          "in_view": true,
+          "signal_sigma": 6.5,
+          "vanished": 0.19
+        },
+        {
+          "x": 267.97,
+          "y": 132.57,
+          "u": 0.4581,
+          "v": 0.2266,
+          "ra": 320.087035,
+          "dec": -20.867105,
+          "in_view": true,
+          "signal_sigma": 0.9,
+          "vanished": 0.59
+        }
+      ],
+      "motion_arcsec": 328.7,
+      "motion_px": 106.8,
+      "rate_arcsec_per_hour": 28.66,
+      "visible_guess": false
+    },
+    {
+      "name": "2012 HH73",
+      "number": 432955,
+      "type": "MB>Inner",
+      "vmag": 20.97,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 706.63,
+          "y": 195.1,
+          "u": 1.2079,
+          "v": 0.3335,
+          "ra": 319.685667,
+          "dec": -20.920136,
+          "in_view": false,
+          "signal_sigma": null,
+          "vanished": null
+        },
+        {
+          "x": 494.42,
+          "y": 113.02,
+          "u": 0.8452,
+          "v": 0.1932,
+          "ra": 319.879925,
+          "dec": -20.8503,
+          "in_view": true,
+          "signal_sigma": 3.1,
+          "vanished": 0.11
+        }
+      ],
+      "motion_arcsec": 700.1,
+      "motion_px": 227.5,
+      "rate_arcsec_per_hour": 61.04,
+      "visible_guess": false
+    },
+    {
+      "name": "2008 TD78",
+      "number": 438737,
+      "type": "MB>Inner",
+      "vmag": 21.19,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 195.03,
+          "y": 347.26,
+          "u": 0.3334,
+          "v": 0.5936,
+          "ra": 320.153862,
+          "dec": -21.05058,
+          "in_view": true,
+          "signal_sigma": 1.2,
+          "vanished": 0.01
+        },
+        {
+          "x": 22.06,
+          "y": 239.6,
+          "u": 0.0377,
+          "v": 0.4096,
+          "ra": 320.312116,
+          "dec": -20.958408,
+          "in_view": true,
+          "signal_sigma": 2.5,
+          "vanished": 3.13
+        }
+      ],
+      "motion_arcsec": 626.9,
+      "motion_px": 203.7,
+      "rate_arcsec_per_hour": 54.66,
+      "visible_guess": false
+    },
+    {
+      "name": "2009 WX228",
+      "number": 666109,
+      "type": "MB>Middle",
+      "vmag": 21.49,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 218.4,
+          "y": 543.31,
+          "u": 0.3733,
+          "v": 0.9287,
+          "ra": 320.132535,
+          "dec": -21.218151,
+          "in_view": true,
+          "signal_sigma": 2.1,
+          "vanished": 0.19
+        },
+        {
+          "x": 53.31,
+          "y": 473.69,
+          "u": 0.0911,
+          "v": 0.8097,
+          "ra": 320.283815,
+          "dec": -21.158524,
+          "in_view": true,
+          "signal_sigma": 1.2,
+          "vanished": -1.9
+        }
+      ],
+      "motion_arcsec": 551.3,
+      "motion_px": 179.2,
+      "rate_arcsec_per_hour": 48.07,
+      "visible_guess": false
+    },
+    {
+      "name": "2006 DR117",
+      "number": 377902,
+      "type": "MB>Middle",
+      "vmag": 21.61,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 11.1,
+          "y": 317.25,
+          "u": 0.019,
+          "v": 0.5423,
+          "ra": 320.322268,
+          "dec": -21.024756,
+          "in_view": true,
+          "signal_sigma": 2.3,
+          "vanished": 2.41
+        },
+        {
+          "x": -65.08,
+          "y": 263.56,
+          "u": -0.1112,
+          "v": 0.4505,
+          "ra": 320.391917,
+          "dec": -20.978752,
+          "in_view": false,
+          "signal_sigma": null,
+          "vanished": null
+        }
+      ],
+      "motion_arcsec": 286.7,
+      "motion_px": 93.2,
+      "rate_arcsec_per_hour": 25.0,
+      "visible_guess": false
+    },
+    {
+      "name": "2010 FW118",
+      "number": 518911,
+      "type": "MB>Outer",
+      "vmag": 21.65,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 580.81,
+          "y": 12.95,
+          "u": 0.9928,
+          "v": 0.0221,
+          "ra": 319.801071,
+          "dec": -20.764672,
+          "in_view": true,
+          "signal_sigma": 0.9,
+          "vanished": -0.27
+        },
+        {
+          "x": 508.94,
+          "y": -44.85,
+          "u": 0.87,
+          "v": -0.0767,
+          "ra": 319.866822,
+          "dec": -20.715354,
+          "in_view": false,
+          "signal_sigma": null,
+          "vanished": null
+        }
+      ],
+      "motion_arcsec": 283.8,
+      "motion_px": 92.2,
+      "rate_arcsec_per_hour": 24.74,
+      "visible_guess": false
+    },
+    {
+      "name": "2008 VJ7",
+      "number": 379017,
+      "type": "MB>Middle",
+      "vmag": 21.79,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 569.11,
+          "y": 591.2,
+          "u": 0.9728,
+          "v": 1.0106,
+          "ra": 319.810919,
+          "dec": -21.258908,
+          "in_view": false,
+          "signal_sigma": null,
+          "vanished": null
+        },
+        {
+          "x": 516.2,
+          "y": 531.07,
+          "u": 0.8824,
+          "v": 0.9078,
+          "ra": 319.85952,
+          "dec": -21.207583,
+          "in_view": true,
+          "signal_sigma": 744.0,
+          "vanished": 0.11
+        }
+      ],
+      "motion_arcsec": 246.4,
+      "motion_px": 80.1,
+      "rate_arcsec_per_hour": 21.49,
+      "visible_guess": false
+    },
+    {
+      "name": "2010 VQ277",
+      "number": 649129,
+      "type": "MB>Inner",
+      "vmag": 21.8,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 460.78,
+          "y": 392.85,
+          "u": 0.7877,
+          "v": 0.6715,
+          "ra": 319.91045,
+          "dec": -21.089498,
+          "in_view": true,
+          "signal_sigma": 2.5,
+          "vanished": -0.04
+        },
+        {
+          "x": 248.89,
+          "y": 326.25,
+          "u": 0.4255,
+          "v": 0.5577,
+          "ra": 320.10453,
+          "dec": -21.03264,
+          "in_view": true,
+          "signal_sigma": 2.2,
+          "vanished": 1.29
+        }
+      ],
+      "motion_arcsec": 683.4,
+      "motion_px": 222.1,
+      "rate_arcsec_per_hour": 59.58,
+      "visible_guess": false
+    },
+    {
+      "name": "2009 YC32",
+      "number": 648695,
+      "type": "MB>Middle",
+      "vmag": 21.85,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 157.16,
+          "y": 316.15,
+          "u": 0.2687,
+          "v": 0.5404,
+          "ra": 320.188522,
+          "dec": -21.023972,
+          "in_view": true,
+          "signal_sigma": 2.7,
+          "vanished": 1.93
+        },
+        {
+          "x": 63.98,
+          "y": 278.1,
+          "u": 0.1094,
+          "v": 0.4754,
+          "ra": 320.273803,
+          "dec": -20.991363,
+          "in_view": true,
+          "signal_sigma": 2.7,
+          "vanished": -0.09
+        }
+      ],
+      "motion_arcsec": 309.7,
+      "motion_px": 100.7,
+      "rate_arcsec_per_hour": 27.0,
+      "visible_guess": false
+    },
+    {
+      "name": "2002 PW188",
+      "number": 616991,
+      "type": "MB>Middle",
+      "vmag": 21.97,
+      "source": "SkyBoT",
+      "frames": [
+        {
+          "x": 139.82,
+          "y": 454.79,
+          "u": 0.239,
+          "v": 0.7774,
+          "ra": 320.204511,
+          "dec": -21.142451,
+          "in_view": true,
+          "signal_sigma": 1.8,
+          "vanished": 2.73
+        },
+        {
+          "x": -2.34,
+          "y": 406.72,
+          "u": -0.004,
+          "v": 0.6952,
+          "ra": 320.334712,
+          "dec": -21.101211,
+          "in_view": false,
+          "signal_sigma": null,
+          "vanished": null
+        }
+      ],
+      "motion_arcsec": 461.8,
+      "motion_px": 150.1,
+      "rate_arcsec_per_hour": 40.26,
+      "visible_guess": false
+    }
+  ],
+  "movers": [
+    "Eleonora"
+  ],
+  "credit": "SPHEREx data: NASA/JPL-Caltech, via NASA/IPAC Infrared Science Archive (IRSA). Solar-system positions: IMCCE SkyBoT; JPL Horizons."
+}
